@@ -3,6 +3,9 @@
 A **Power BI dashboard** built to analyze and visualize **bank transaction data** with real-time insights into customers, transactions, and risk.  
 This project demonstrates advanced data modeling, DAX calculations, and interactive reporting for financial analytics.
 
+## 🔗 Dashboard Link
+[![View Dashboard](https://img.shields.io/badge/PowerBI-Dashboard-yellow?style=for-the-badge&logo=powerbi)](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ZjkxMjQtNTg5MS00OTg5LTg4N2YtNzNlMTIyN2YxNjM1IiwidCI6ImZjYjQ1ZGJlLTNhNTktNDg1Zi1hMGEyLTEzZWJhZjI3NDE1YiJ9)
+
 ---
 
 ## 🚀 Features
